@@ -9,11 +9,13 @@ feign:
         loggerLevel: FULL
 
 
-logging:
-  level:
-    root: INFO
-    org.springframework.cloud.openfeign: DEBUG
-    org.test.feignclienttest: DEBUG
+spring:
+  cloud:
+    openfeign:
+      client:
+        config:
+          default:
+            loggerLevel: FULL
 
 
 external:
